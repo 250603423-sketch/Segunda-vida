@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560">
+<rect width="900" height="560" rx="28" fill="#e8efe2"/>
+<circle cx="710" cy="125" r="62" fill="#d3dfc8"/>
+<path d="M0 420 Q180 350 340 430 T680 410 T900 430 V560 H0Z" fill="#b7cba9"/>
+<path d="M100 425 Q190 330 280 425" fill="none" stroke="#66845c" stroke-width="18" stroke-linecap="round"/>
+<path d="M235 420 Q320 310 405 420" fill="none" stroke="#66845c" stroke-width="18" stroke-linecap="round"/>
+<g transform="translate(440 190)">
+<path d="M40 160 L85 40 L180 40 L225 160Z" fill="#78966a"/>
+<path d="M85 40 Q130 -10 180 40" fill="#a9c39a"/>
+<path d="M130 38 Q80 -35 35 -5 Q45 40 130 38" fill="#52734a"/>
+<path d="M135 38 Q170 -45 235 -15 Q220 35 135 38" fill="#6f9563"/>
+<path d="M130 38 L130 5" stroke="#315b40" stroke-width="9"/>
+<path d="M40 160 H225 L205 245 H60Z" fill="#d1b99a"/>
+<path d="M60 190 H205" stroke="#b39878" stroke-width="9"/>
+</g>
+<g fill="#244c37" font-family="Arial,sans-serif" text-anchor="middle">
+<text x="450" y="85" font-size="42" font-weight="bold">Cuidar nuestro entorno</text>
+<text x="450" y="510" font-size="26">Reducir · Reutilizar · Reciclar</text>
+</g></svg>

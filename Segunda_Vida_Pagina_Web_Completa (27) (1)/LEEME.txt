@@ -1,0 +1,24 @@
+SEGUNDA VIDA - SITIO WEB COMPLETO
+
+ESTRUCTURA:
+- index.html
+- contenido.html
+- actividades.html
+- donaciones.html
+- contacto.html
+- css/estilos.css
+- js/menu.js
+- js/formulario.js
+- imagenes/actividades.jpeg
+- imagenes/concientizacion.svg
+- imagenes/donaciones.svg
+
+CÓMO ABRIR:
+1. Descomprime el ZIP.
+2. Abre la carpeta "Segunda_Vida_Web_Completa" en Visual Studio Code.
+3. Abre index.html y usa "Open with Live Server" si tienes esa extensión; también puedes abrir index.html directamente en el navegador.
+4. Si ya tienes fotografías propias para concientización y donaciones, puedes reemplazar los SVG por tus fotos y actualizar el nombre en el HTML o guardar las fotos con los nombres indicados.
+
+NOTA:
+La foto actividades.jpeg es el recorte de la fotografía de la maceta que compartiste en la captura de VS Code.
+El formulario de contacto es visual/de demostración; no envía correos reales hasta conectarlo a un servicio.
